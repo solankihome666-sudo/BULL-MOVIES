@@ -306,7 +306,7 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """<b><a href="https://t.me/+oxT_mZAXID9kMWNl">[@BuLLMoviesNeT] {file_caption}</a></b>
+   CAPTION = """<b><a href="https://t.me/+oxT_mZAXID9kMWNl">{file_caption}</a></b>
 
 <blockquote><b><a href="https://t.me/BuLLMoviesNeT">🏆 JOIN TG:- 『@BuLLMoviesNeT』</a></b></blockquote>"""
     
