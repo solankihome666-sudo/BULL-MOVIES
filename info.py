@@ -155,7 +155,7 @@ PREMIUM_USER = [int(user) if id_pattern.search(user) else user for user in envir
 # ============================
 # Add movie/series names here that require Premium subscription
 PREMIUM_MOVIES = [
-    "Sanju", "KGF", "PUSHPA", "RRR", "SALAAR",
+    "Sanju", "K G F", "PUSHPA", "RRR", "SALAAR",
     
 ]
 
