@@ -62,7 +62,7 @@ auth_channels     = environ.get("AUTH_CHANNELS", "100")# Channels for force sub 
 # ============================
 # Payment Configuration
 # ============================
-QR_CODE = environ.get('QR_CODE', 'https://i.ibb.co/h0hgz8f/photo-2026-12-24-09-45-19-7722804416041975836.jpg')    # QR code image for payments
+QR_CODE = environ.get('QR_CODE', '')    # QR code image for payments
 OWNER_UPI_ID = environ.get('OWNER_UPI_ID', 'ɴᴏ ᴀᴠᴀɪʟᴀʙʟᴇ ʀɪɢʜᴛ ɴᴏᴡ')    # Owner UPI ID for payments
 
 # Premium Plans Prices & Links
