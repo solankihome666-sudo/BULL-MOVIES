@@ -127,11 +127,11 @@ if not GPLINKS_API_KEY:
 SHORTENER_API = GPLINKS_API_KEY
 SHORTENER_WEBSITE = "gplinks.com"
 
-SHORTENER_API2 = environ.get("SHORTENER_API2", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip() or GPLINKS_API_KEY
-SHORTENER_WEBSITE2 = "gplinks.com"
+SHORTENER_API2 = environ.get("SHORTENER_API2", "59ede6f815b0499a107b5324186c9ea6869278fe").strip() or GPLINKS_API_KEY
+SHORTENER_WEBSITE2 = "https://liteshort.com"
 
-SHORTENER_API3 = environ.get("SHORTENER_API3", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip() or GPLINKS_API_KEY
-SHORTENER_WEBSITE3 = "gplinks.com"
+SHORTENER_API3 = environ.get("SHORTENER_API3", "59ede6f815b0499a107b5324186c9ea6869278fe").strip() or GPLINKS_API_KEY
+SHORTENER_WEBSITE3 = "https://liteshort.com"
 
 TWO_VERIFY_GAP = int(environ.get('TWO_VERIFY_GAP', "1200")) # Time gap for two-step verification in seconds (default: 20 minutes)
 THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "54000"))    
@@ -155,7 +155,7 @@ PREMIUM_USER = [int(user) if id_pattern.search(user) else user for user in envir
 # ============================
 # Add movie/series names here that require Premium subscription
 PREMIUM_MOVIES = [
-    "Sanju", "K G F", "PUSHPA", "RRR", "SALAAR",
+ "K G F", "PUSHPA", "RRR", "SALAAR",
     
 ]
 
