@@ -1481,7 +1481,7 @@ async def cb_handler(client: Client, query: CallbackQuery):
         buttons = [[InlineKeyboardButton('✪ ᴀᴅᴅ ᴍᴇ ᴛᴏ ʏᴏᴜʀ ɢʀᴏᴜᴘ ✪', url=f'http://t.me/{temp.U_NAME}?startgroup=true')
                 ],[
                     InlineKeyboardButton('✧ ɢʀᴏᴜᴘ ✧', url='https://t.me/+7g7QaPehTcM5NWM1'),
-                    InlineKeyboardButton('✧ CHANNEL ✧', url='https://t.me/BuLLMoviesNeT')
+                    InlineKeyboardButton('✧ ᴄʜᴀɴɴᴇʟ ✧', url='https://t.me/BuLLMoviesNeT')
                 ],[
                     InlineKeyboardButton('✧ ʜᴇʟᴘ ✧', callback_data='help'),
                     InlineKeyboardButton('✧ ᴀʙᴏᴜᴛ ✧', callback_data='about')
