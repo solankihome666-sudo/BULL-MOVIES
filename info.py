@@ -124,7 +124,7 @@ GPLINKS_API_KEY = environ.get("GPLINKS_API_KEY", "457d9a6327d60c44d26abb2ec3fb52
 if not GPLINKS_API_KEY:
     GPLINKS_API_KEY = environ.get("SHORTENER_API", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip()
 
-SHORTENER_API = environ.get("SHORTENER_API2", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip() or GPLINKS_API_KEY
+SHORTENER_API = environ.get("SHORTENER_API", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip() or GPLINKS_API_KEY
 SHORTENER_WEBSITE = environ.get("SHORTENER_WEBSITE", "https://gplinks.com").strip()
 
 SHORTENER_API2 = environ.get("SHORTENER_API2", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip() or GPLINKS_API_KEY
