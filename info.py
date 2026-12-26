@@ -45,7 +45,7 @@ FSUB_PICS = (environ.get('FSUB_PICS', 'https://i.ibb.co/60KvY9PZ/1563a6e4-9b0b-4
 # ============================
 ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '2017626702 5685076977').split()] # Replace with the actual admin ID(s) to add
 CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHANNELS', '-1003998263130').split()]  # Channel id for auto indexing (make sure bot is admin)
-DAILY_DOWNLOAD_LIMIT = int(environ.get("DAILY_DOWNLOAD_LIMIT", "200"))
+DAILY_DOWNLOAD_LIMIT = int(environ.get("DAILY_DOWNLOAD_LIMIT", "4"))
 
 LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1004492076174'))  # Log channel id (make sure bot is admin)
 BIN_CHANNEL = int(environ.get('BIN_CHANNEL', '-1002826155516'))  # Bin channel id (make sure bot is admin)
@@ -120,18 +120,18 @@ TUTORIAL_2 = environ.get("TUTORIAL_2", "https://t.me/BuLLMoviesNeT")   # Second 
 TUTORIAL_3 = environ.get("TUTORIAL_3", "https://t.me/BuLLMoviesNeT")   # Third tutorial link for verification
 
 # GPLinks & Shortener Configuration
-GPLINKS_API_KEY = environ.get("GPLINKS_API_KEY", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip()
+GPLINKS_API_KEY = environ.get("GPLINKS_API_KEY", "59ede6f815b0499a107b5324186c9ea6869278fe").strip()
 if not GPLINKS_API_KEY:
-    GPLINKS_API_KEY = environ.get("SHORTENER_API", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip()
+    GPLINKS_API_KEY = environ.get("SHORTENER_API", "59ede6f815b0499a107b5324186c9ea6869278fe").strip()
 
-SHORTENER_API = environ.get("SHORTENER_API", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip()
-SHORTENER_WEBSITE = environ.get("SHORTENER_WEBSITE", "https://gplinks.com").strip()
+SHORTENER_API = environ.get("SHORTENER_API", "59ede6f815b0499a107b5324186c9ea6869278fe").strip()
+SHORTENER_WEBSITE = environ.get("SHORTENER_WEBSITE", "https://liteshort.com").strip()
 
-SHORTENER_API2 = environ.get("SHORTENER_API2", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip()
-SHORTENER_WEBSITE2 = environ.get("SHORTENER_WEBSITE2", "https://gplinks.com").strip()
+SHORTENER_API2 = environ.get("SHORTENER_API2", "59ede6f815b0499a107b5324186c9ea6869278fe").strip()
+SHORTENER_WEBSITE2 = environ.get("SHORTENER_WEBSITE2", "https://liteshort.com").strip()
 
-SHORTENER_API3 = environ.get("SHORTENER_API3", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip()
-SHORTENER_WEBSITE3 = environ.get("SHORTENER_WEBSITE3", "https://gplinks.com").strip()
+SHORTENER_API3 = environ.get("SHORTENER_API3", "59ede6f815b0499a107b5324186c9ea6869278fe").strip()
+SHORTENER_WEBSITE3 = environ.get("SHORTENER_WEBSITE3", "https://liteshort.com").strip()
 
 TWO_VERIFY_GAP = int(environ.get('TWO_VERIFY_GAP', "1200")) # Time gap for two-step verification in seconds (default: 20 minutes)
 THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "54000"))    
