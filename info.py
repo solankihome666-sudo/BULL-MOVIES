@@ -121,7 +121,7 @@ TUTORIAL_3 = environ.get("TUTORIAL_3", "https://t.me/MovieHuntZone/2133")   # Th
 
 # GPLinks & Shortener Configuration
 GPLINKS_API_KEY = environ.get("GPLINKS_API_KEY", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip()
-if not GPLINKS_API_KEY:
+GPLINKS_API_KEY:
     GPLINKS_API_KEY = environ.get("SHORTENER_API", "457d9a6327d60c44d26abb2ec3fb524fe5d8250b").strip()
 
 SHORTENER_API = GPLINKS_API_KEY
