@@ -37,7 +37,7 @@ PICS = (environ.get('PICS', 'https://i.ibb.co/60KvY9PZ/1563a6e4-9b0b-4fc6-b0a4-1
 NOR_IMG = environ.get("NOR_IMG", "https://graph.org/file/e20b5fdaf217252964202.jpg")
 MELCOW_PHOTO = environ.get("MELCOW_PHOTO", "https://graph.org/file/56b5deb73f3b132e2bb73.jpg")
 SPELL_IMG = environ.get("SPELL_IMG", "https://graph.org/file/13702ae26fb05df52667c.jpg")
-SUBSCRIPTION = (environ.get('SUBSCRIPTION', 'https://i.ibb.co/whKWMrbF/photo-2026-12-28-18-29-04-7724423726086750240.jpg'))
+SUBSCRIPTION = (environ.get('SUBSCRIPTION', 'https://i.ibb.co/GfGFHKxj/photo-2026-12-28-18-36-56-7724425753311313948.jpg'))
 FSUB_PICS = (environ.get('FSUB_PICS', 'https://i.ibb.co/60KvY9PZ/1563a6e4-9b0b-4fc6-b0a4-12706e8e223a.jpg')).split()  # Fsub pic
 
 # ============================
