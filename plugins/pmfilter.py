@@ -761,7 +761,7 @@ async def filter_seasons_cb_handler(client: Client, query: CallbackQuery):
                 [
                     InlineKeyboardButton(
                         f"🔗 {get_size(f.file_size)} ≽ " +
-                        clean_filename(file.caption),
+                        display_filename(f.caption),
                         callback_data=f"file#{f.file_id}",
                     )
                 ]
