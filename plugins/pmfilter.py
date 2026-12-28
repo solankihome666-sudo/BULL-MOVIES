@@ -169,7 +169,7 @@ async def next_page(bot, query):
         btn = [
             [
                 InlineKeyboardButton(text=f"🔗 {get_size(file.file_size)} ≽ " + clean_filename(
-                    file.file_name), callback_data=f'file#{file.file_id}'),
+                    file.caption), callback_data=f'file#{file.file_id}'),
             ]
             for file in files
         ]
