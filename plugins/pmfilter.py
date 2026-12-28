@@ -887,7 +887,7 @@ async def cb_handler(client: Client, query: CallbackQuery):
             return await query.answer("File not found.", show_alert=True)
         file = files[0]
         premium_config = await db.get_premium_settings((await client.get_me()).id)
-        if premium_config['enabled'] and is_premium_movie(file.file_name):
+        if premium_config['enabled'] and is_premium_movie(file.caption):
             is_premium = await db.has_premium_access(query.from_user.id)
             if not is_premium:
                 trials = await db.get_premium_trial(query.from_user.id, premium_config['trial_limit'])
