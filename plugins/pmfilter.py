@@ -1001,7 +1001,7 @@ async def cb_handler(client: Client, query: CallbackQuery):
             try:
                 for file in files:
                     file_ids = file.file_id
-                    file_name = file.file_name
+                    file_name = file.caption
                     result = await Media.collection.delete_one({
                         '_id': file_ids,
                     })
@@ -1866,7 +1866,7 @@ async def auto_filter(client, msg, spoll=False):
             btn = [
                 [
                     InlineKeyboardButton(text=f"🔗 {get_size(file.file_size)} ≽ " + clean_filename(
-                        file.file_name), callback_data=f'file#{file.file_id}'),
+                        file.caption), callback_data=f'file#{file.file_id}'),
                 ]
                 for file in files
             ]
