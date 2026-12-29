@@ -545,9 +545,10 @@ async def save_group_settings(group_id, key, value):
     await db.update_settings(group_id, current)
 
 def clean_filename(file_name):
-    prefixes = ('[', '@', 'www.')
+    prefixes = ('@', 'www.')
     unwanted = {word.lower() for word in BAD_WORDS}
-    
+    # Only remove [...] blocks if they contain @ or www.
+    file_name = re.sub(r'\[[^\]]*(?:@|www\.)[^\]]*\]', '', file_name, flags=re.IGNORECASE)
     file_name = ' '.join(
         word for word in file_name.split()
         if not (word.startswith(prefixes) or word.lower() in unwanted)
